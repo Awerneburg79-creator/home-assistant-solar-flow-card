@@ -610,7 +610,7 @@ class SolarFlowCard extends HTMLElement {
         .live-dot { width:8px; height:8px; border-radius:50%; background:#22b573; box-shadow:0 0 0 4px rgba(34,181,115,.14); }
         .dashboard { display:grid; gap:16px; padding:10px 18px 18px; }
         .scene-wrap { position:relative; padding-top:28px; min-width:0; align-self:start; }
-        solar-energy-flow { display:block; width:100%; background:#fff; border-radius:16px; overflow:hidden; }
+        solar-energy-flow { display:block; width:100%; background:#18212b; border-radius:16px; overflow:hidden; }
         .summary-strip { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; min-width:0; }
         .storage-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:inherit; grid-column:1 / -1; min-width:0; container-type:inline-size; }
         .storage-pair .summary { display:flex; flex-direction:column; }
