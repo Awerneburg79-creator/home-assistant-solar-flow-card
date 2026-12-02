@@ -181,7 +181,7 @@ svg{width:100%;height:auto;display:block;overflow:visible}
         </defs>
 <!-- HOUSE -->
         <g class="softShadow">
-          <rect id="houseShell" x="430" y="270" width="790" height="510" rx="2" fill="#f3f4f6" stroke="#99a2aa" stroke-width="2"/>
+          <rect id="houseShell" x="430" y="270" width="790" height="510" rx="2" fill="#18212b" stroke="#99a2aa" stroke-width="2"/>
           <polygon id="roof" points="390,272 525,103 1160,103 1252,272" fill="url(#roofGrad)" stroke="#1f2937" stroke-width="3"/>
           <polygon id="roofSide" points="1160,103 1252,272 1212,272 1138,124" fill="#1b252c"/>
           <rect id="chimney" x="919" y="75" width="40" height="34" fill="#69747b" stroke="#1f2937" stroke-width="2"/>
